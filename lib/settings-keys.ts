@@ -1,0 +1,1 @@
+export const SETTING_KEYS = ["phone", "whatsapp", "email", "notifyEmail", "address", "hours", "facebook", "instagram", "tiktok", "youtube", "linkedin", "heroHeadline", "heroText", "heroImage", "aboutStory", "bio", "bioIsPlaceholder", "metaTitle", "metaDescription"] as const;
